@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-brand-voice",
-  "homepage": "https://github.com/vbc-official/ai-brand-voice",
+  "homepage": "https://github.com/vbc-official",
   "description": "Codify brand tone guidelines, vocabulary rules, do/don't matrices, and copy calibration. Chuẩn hóa giọng điệu thương hiệu, quy tắc ngôn từ và bộ khung kiểm duyệt nội dung. Target: Brand Teams, Copywriters / Đội thương hiệu, Người viết.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

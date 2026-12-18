@@ -1,15 +1,7 @@
 ---
 name: ai-brand-voice
-description: "Codify brand tone guidelines, vocabulary rules, do/don't matrices, and copy calibration. / Chuẩn hóa giọng điệu thương hiệu, quy tắc ngôn từ và bộ khung kiểm duyệt nội dung."
-metadata:
-  title: "AI Brand Voice"
-  group: "Global Bilingual"
-  target_users: "Brand Teams, Copywriters / Đội thương hiệu, Người viết"
-  menu_categories:
-    - "Marketing"
-    - "Writing"
-    - "Business"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Brand Voice: Codify brand tone guidelines, vocabulary rules, do/don't matrices, and copy calibration. / Chuẩn hóa giọng điệu thương hiệu, quy tắc ngôn từ và bộ khung kiểm duyệt nội dung.
 ---
 
 # AI Brand Voice
