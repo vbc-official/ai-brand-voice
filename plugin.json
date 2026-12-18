@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-brand-voice",
   "homepage": "https://github.com/vbc-official",
-  "description": "Codify brand tone guidelines, vocabulary rules, do/don't matrices, and copy calibration. Chuẩn hóa giọng điệu thương hiệu, quy tắc ngôn từ và bộ khung kiểm duyệt nội dung. Target: Brand Teams, Copywriters / Đội thương hiệu, Người viết.",
+  "description": "Codify brand tone guidelines, vocabulary rules, do/don't matrices, and copy calibration | Chuẩn hóa giọng điệu thương hiệu, quy tắc ngôn từ và bộ khung kiểm duyệt nội dung",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Creating a Brand Voice & Tone Style Guide from scratch for a company, personal brand, or product line",
